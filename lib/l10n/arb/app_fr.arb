@@ -1,0 +1,30 @@
+{
+    "@@locale": "fr",
+    "english": "Anglais",
+    "spanish": "Espagnol",
+    "german": "Allemand",
+    "french": "Français",
+    "select": "Sélectionnez votre langue préférée",
+    "connect": "Connectez-vous avec \nvotre communauté \npartout où vous êtes",
+    "withApple": "Continuer avec Apple ID",
+    "withGoogle": "Continuer avec Google",
+    "withEmail": "Continuer avec E-mail",
+    "bySignUp": "En vous inscrivant, vous acceptez les Conditions d'utilisation et la Politique de confidentialité sur la façon dont nous traitons vos données.",
+    "members": "membres",
+    "@members": {
+      "description": "{amount} membres",
+      "placeholders": {
+        "amount": {
+          "type": "String"
+        }
+      }
+    },
+    "like": "J'aime",
+    "comment": "Commentaire",
+    "share": "Partager",
+    "write": "Écrivez quelque chose...",
+    "congrats": "Félicitations à @Adekoya pour la nouvelle voiture. Qui est disponible pour un petit tour en ville dans ma Benzo !!",
+    "feed": "Fil d'actualité",
+    "media": "Médias",
+    "events": "Événements"
+  }

@@ -1,0 +1,30 @@
+{
+    "@@locale": "es",
+    "english": "Inglés",
+    "spanish": "Español",
+    "german": "Alemán",
+    "french": "Francés",
+    "select": "Selecciona tu idioma preferido",
+    "connect": "Conéctate con \ntu comunidad \ndondequiera que estés",
+    "withApple": "Continuar con Apple ID",
+    "withGoogle": "Continuar con Google",
+    "withEmail": "Continuar con E-mail",
+    "bySignUp": "Al registrarte, aceptas los Términos de Uso y la Política de Privacidad sobre cómo procesamos tus datos.",
+    "members": "miembros",
+    "@members": {
+      "description": "{amount} miembros",
+      "placeholders": {
+        "amount": {
+          "type": "String"
+        }
+      }
+    },
+    "like": "Me gusta",
+    "comment": "Comentario",
+    "share": "Compartir",
+    "write": "Escribe algo...",
+    "congrats": "¡¡Felicidades a @Adekoya por el nuevo coche. ¿Quién está disponible para dar una vuelta rápida por la ciudad en mi Benzo!!",
+    "feed": "Feed",
+    "media": "Medios",
+    "events": "Eventos"
+  }

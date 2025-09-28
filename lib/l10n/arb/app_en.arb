@@ -1,0 +1,25 @@
+{
+  "@@locale": "en",
+  "english": "English",
+  "spanish":"Spanish",
+  "german": "German",
+  "french": "French",
+  "select":"Select your preferred language",
+  "connect":"Connect with \nyour community \nwherever you are",
+  "withApple":"Continue with Apple ID",
+  "withGoogle":"Continue with Google",
+  "withEmail":"Continue with E-mail",
+  "bySignUp":"By signing up, you accept the Terms of Use and Privacy Policy of how we process your data.",
+  "members":"members",
+
+    "like":"Like",
+      "comment":"Comment",
+      "share":"Share",
+      "write":"Write Something...",
+      "congrats":"Congratulations to @Adekoya for the new whip. Who’s available for a quick spin around the city in my Benzo!!",
+
+      "feed":"Feed",
+      "media":"Media",
+      "events":"Events"
+}
+

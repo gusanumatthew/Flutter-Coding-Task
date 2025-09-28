@@ -1,0 +1,30 @@
+{
+    "@@locale": "de",
+    "english": "Englisch",
+    "spanish": "Spanisch",
+    "german": "Deutsch",
+    "french": "Französisch",
+    "select": "Wählen Sie Ihre bevorzugte Sprache",
+    "connect": "Verbinden Sie sich mit \nIhrer Gemeinschaft \nwo immer Sie sind",
+    "withApple": "Mit Apple ID fortfahren",
+    "withGoogle": "Mit Google fortfahren",
+    "withEmail": "Mit E-Mail fortfahren",
+    "bySignUp": "Mit der Anmeldung akzeptieren Sie die Nutzungsbedingungen und die Datenschutzrichtlinie zur Verarbeitung Ihrer Daten.",
+    "members": "Mitglieder",
+    "@members": {
+      "description": "{amount} Mitglieder",
+      "placeholders": {
+        "amount": {
+          "type": "String"
+        }
+      }
+    },
+    "like": "Gefällt mir",
+    "comment": "Kommentar",
+    "share": "Teilen",
+    "write": "Schreiben Sie etwas...",
+    "congrats": "Herzlichen Glückwunsch an @Adekoya für das neue Auto. Wer ist für eine schnelle Spritztour durch die Stadt in meinem Benzo verfügbar!!",
+    "feed": "Feed",
+    "media": "Medien",
+    "events": "Veranstaltungen"
+  }
